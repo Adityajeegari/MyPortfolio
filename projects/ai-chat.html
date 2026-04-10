@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Assistant - Aditya Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        
+        .project-detail {
+            padding: 4rem 0;
+        }
+        
+        .project-info {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .gallery-item {
+            background: var(--bg-light);
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: var(--gradient);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: 500;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .project-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3><a href="../index.html" style="color: inherit; text-decoration: none;">Aditya</a></h3>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <h1>AI Chat Assistant</h1>
+            <p>Intelligent conversational AI with natural language processing capabilities</p>
+            <div class="tech-stack">
+                <span class="tech-item">Python</span>
+                <span class="tech-item">TensorFlow</span>
+                <span class="tech-item">NLP</span>
+                <span class="tech-item">FastAPI</span>
+                <span class="tech-item">React</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-info">
+                <div class="project-description">
+                    <h2>Project Overview</h2>
+                    <p>An advanced AI-powered chat assistant that leverages cutting-edge natural language processing and machine learning techniques to provide intelligent, context-aware conversations. The system can understand user intent, maintain conversation context, and provide relevant responses across various domains.</p>
+                    
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li>Natural language understanding and generation</li>
+                        <li>Context-aware conversation management</li>
+                        <li>Multi-domain knowledge base integration</li>
+                        <li>Sentiment analysis and emotion detection</li>
+                        <li>Real-time response generation</li>
+                        <li>Conversation history and analytics</li>
+                        <li>Multi-language support</li>
+                        <li>Intent classification and entity extraction</li>
+                        <li>Customizable personality and tone</li>
+                        <li>API integration for external services</li>
+                    </ul>
+
+                    <h3>AI Architecture</h3>
+                    <p>The assistant uses a transformer-based architecture built on top of TensorFlow, incorporating attention mechanisms for better context understanding. The NLP pipeline includes tokenization, named entity recognition, intent classification, and response generation modules.</p>
+                    
+                    <p>The system employs reinforcement learning techniques to improve responses over time based on user feedback. Advanced preprocessing handles text normalization, spell correction, and context extraction to ensure accurate understanding of user queries.</p>
+
+                    <h3>Machine Learning Models</h3>
+                    <p>Multiple specialized models work together: BERT for text understanding, GPT-style models for generation, and CNN-LSTM networks for sentiment analysis. The ensemble approach ensures robust performance across different conversation types.</p>
+                </div>
+                
+                <div class="project-sidebar">
+                    <div class="project-card">
+                        <h3>Project Details</h3>
+                        <p><strong>Duration:</strong> 8 months</p>
+                        <p><strong>Team Size:</strong> 5 developers</p>
+                        <p><strong>My Role:</strong> AI/ML Engineer</p>
+                        <p><strong>Status:</strong> In Production</p>
+                        
+                        <h4>Technologies Used</h4>
+                        <div class="skill-items" style="grid-template-columns: 1fr;">
+                            <div class="skill-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python 3.11</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-brain"></i>
+                                <span>TensorFlow 2.13</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-language"></i>
+                                <span>NLTK & spaCy</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-rocket"></i>
+                                <span>FastAPI</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-react"></i>
+                                <span>React Frontend</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="https://github.com" target="_blank" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="btn btn-outline" style="width: 100%;">
+                                <i class="fas fa-comments"></i> Try Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Gallery -->
+            <div class="project-gallery">
+                <div class="gallery-item">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-brain"></i>
+                </div>
+            </div>
+
+            <!-- ML Pipeline -->
+            <div style="margin-top: 3rem;">
+                <h2>Machine Learning Pipeline</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div class="project-card">
+                        <h3>Data Preprocessing</h3>
+                        <p>Text cleaning, tokenization, stemming, and feature extraction using advanced NLP techniques and custom preprocessing pipelines.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Model Training</h3>
+                        <p>Training multiple neural networks including transformers, LSTM networks, and ensemble models with distributed computing on GPU clusters.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Intent Recognition</h3>
+                        <p>Deep learning models for classifying user intents with 95%+ accuracy using BERT and custom transformer architectures.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Response Generation</h3>
+                        <p>Advanced text generation using GPT-style models with controlled generation techniques for coherent and relevant responses.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance Metrics -->
+            <div style="margin-top: 3rem;">
+                <h2>Performance & Metrics</h2>
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 2rem;">
+                    <div class="stat" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); text-align: center;">
+                        <h3 style="color: var(--primary-color); font-size: 2.5rem; margin-bottom: 0.5rem;">95%</h3>
+                        <p style="color: var(--text-light);">Intent Accuracy</p>
+                    </div>
+                    <div class="stat" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); text-align: center;">
+                        <h3 style="color: var(--primary-color); font-size: 2.5rem; margin-bottom: 0.5rem;">200ms</h3>
+                        <p style="color: var(--text-light);">Avg Response Time</p>
+                    </div>
+                    <div class="stat" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); text-align: center;">
+                        <h3 style="color: var(--primary-color); font-size: 2.5rem; margin-bottom: 0.5rem;">15+</h3>
+                        <p style="color: var(--text-light);">Languages</p>
+                    </div>
+                    <div class="stat" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); text-align: center;">
+                        <h3 style="color: var(--primary-color); font-size: 2.5rem; margin-bottom: 0.5rem;">1M+</h3>
+                        <p style="color: var(--text-light);">Conversations</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Challenges -->
+            <div style="margin-top: 3rem;">
+                <h2>Technical Challenges & Solutions</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div class="project-card">
+                        <h3>Context Management</h3>
+                        <p>Implementing long-term memory and context tracking using attention mechanisms and memory networks to maintain coherent conversations.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Scalability</h3>
+                        <p>Optimizing model inference for real-time responses using model quantization, caching strategies, and distributed deployment.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Training Data</h3>
+                        <p>Creating high-quality training datasets through data augmentation, synthetic data generation, and active learning techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Aditya. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

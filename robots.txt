@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Block sensitive files
+Disallow: /*.py$
+Disallow: /extract_resume.py
+Disallow: /.git/
+
+# Sitemap location
+Sitemap: https://yourwebsite.com/sitemap.xml

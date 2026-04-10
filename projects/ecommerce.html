@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Platform - Aditya Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        
+        .project-detail {
+            padding: 4rem 0;
+        }
+        
+        .project-info {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .gallery-item {
+            background: var(--bg-light);
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: var(--gradient);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: 500;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .project-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3><a href="../index.html" style="color: inherit; text-decoration: none;">Aditya</a></h3>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <h1>E-Commerce Platform</h1>
+            <p>Full-stack online shopping solution with modern UI and secure payments</p>
+            <div class="tech-stack">
+                <span class="tech-item">React</span>
+                <span class="tech-item">Node.js</span>
+                <span class="tech-item">MongoDB</span>
+                <span class="tech-item">Express</span>
+                <span class="tech-item">Stripe API</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-info">
+                <div class="project-description">
+                    <h2>Project Overview</h2>
+                    <p>A comprehensive e-commerce platform built with the MERN stack, featuring a modern responsive design, secure payment processing, and an intuitive admin dashboard. The application supports multiple product categories, user authentication, shopping cart functionality, and order management.</p>
+                    
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li>Responsive product catalog with search and filtering</li>
+                        <li>User authentication and profile management</li>
+                        <li>Shopping cart and wishlist functionality</li>
+                        <li>Secure payment processing with Stripe</li>
+                        <li>Order tracking and history</li>
+                        <li>Admin dashboard for inventory management</li>
+                        <li>Product reviews and ratings system</li>
+                        <li>Email notifications for orders</li>
+                        <li>Mobile-first responsive design</li>
+                        <li>SEO optimization</li>
+                    </ul>
+
+                    <h3>Technical Architecture</h3>
+                    <p>The platform follows a microservices architecture with a React frontend communicating with a Node.js backend through RESTful APIs. MongoDB serves as the primary database, with Redis for session management and caching. The application is containerized using Docker and deployed on AWS.</p>
+                    
+                    <p>Security features include JWT authentication, input validation, rate limiting, and HTTPS encryption. Payment processing is handled securely through Stripe's API with webhook integration for real-time payment status updates.</p>
+                </div>
+                
+                <div class="project-sidebar">
+                    <div class="project-card">
+                        <h3>Project Details</h3>
+                        <p><strong>Duration:</strong> 4 months</p>
+                        <p><strong>Team Size:</strong> 3 developers</p>
+                        <p><strong>My Role:</strong> Full-Stack Developer</p>
+                        <p><strong>Status:</strong> Live Production</p>
+                        
+                        <h4>Technologies Used</h4>
+                        <div class="skill-items" style="grid-template-columns: 1fr;">
+                            <div class="skill-item">
+                                <i class="fab fa-react"></i>
+                                <span>React 18</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-node-js"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database"></i>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-server"></i>
+                                <span>Express.js</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Stripe API</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-aws"></i>
+                                <span>AWS Deployment</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="https://github.com" target="_blank" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="btn btn-outline" style="width: 100%;">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Gallery -->
+            <div class="project-gallery">
+                <div class="gallery-item">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-lock"></i>
+                </div>
+            </div>
+
+            <!-- Additional Information -->
+            <div style="margin-top: 3rem;">
+                <h2>Development Highlights</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div class="project-card">
+                        <h3>Performance Optimization</h3>
+                        <p>Implemented lazy loading, code splitting, and image optimization to achieve 95+ Lighthouse scores. Used React.memo and useMemo for component optimization.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Security Implementation</h3>
+                        <p>Integrated comprehensive security measures including JWT tokens, input sanitization, rate limiting, and secure payment processing with PCI compliance.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Responsive Design</h3>
+                        <p>Created a mobile-first design that works seamlessly across all devices, with touch-optimized interfaces and progressive web app capabilities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- API Features -->
+            <div style="margin-top: 3rem;">
+                <h2>API Endpoints & Features</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                    <div class="project-card" style="padding: 1.5rem;">
+                        <h4>Authentication</h4>
+                        <p>User registration, login, JWT tokens, password reset</p>
+                    </div>
+                    <div class="project-card" style="padding: 1.5rem;">
+                        <h4>Products</h4>
+                        <p>CRUD operations, search, filtering, categories</p>
+                    </div>
+                    <div class="project-card" style="padding: 1.5rem;">
+                        <h4>Orders</h4>
+                        <p>Cart management, checkout, order tracking</p>
+                    </div>
+                    <div class="project-card" style="padding: 1.5rem;">
+                        <h4>Payments</h4>
+                        <p>Stripe integration, webhooks, refunds</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Aditya. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

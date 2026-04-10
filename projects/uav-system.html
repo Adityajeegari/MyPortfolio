@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UAV Control System - Aditya Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .project-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        
+        .project-detail {
+            padding: 4rem 0;
+        }
+        
+        .project-info {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .gallery-item {
+            background: var(--bg-light);
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: var(--gradient);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-weight: 500;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .project-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3><a href="../index.html" style="color: inherit; text-decoration: none;">Aditya</a></h3>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../index.html#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <h1>UAV Control System</h1>
+            <p>Advanced autonomous drone navigation with real-time monitoring</p>
+            <div class="tech-stack">
+                <span class="tech-item">ROS2</span>
+                <span class="tech-item">Python</span>
+                <span class="tech-item">Computer Vision</span>
+                <span class="tech-item">OpenCV</span>
+                <span class="tech-item">Machine Learning</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details -->
+    <section class="project-detail">
+        <div class="container">
+            <div class="project-info">
+                <div class="project-description">
+                    <h2>Project Overview</h2>
+                    <p>The UAV Control System is a comprehensive solution for autonomous drone operations, featuring advanced navigation algorithms, real-time monitoring capabilities, and intelligent decision-making systems. Built using ROS2 (Robot Operating System), this project demonstrates cutting-edge robotics and AI technologies.</p>
+                    
+                    <h3>Key Features</h3>
+                    <ul class="feature-list">
+                        <li>Autonomous flight path planning and navigation</li>
+                        <li>Real-time obstacle detection and avoidance</li>
+                        <li>Computer vision-based object recognition</li>
+                        <li>GPS and sensor fusion for precise positioning</li>
+                        <li>Remote monitoring and control interface</li>
+                        <li>Emergency landing protocols</li>
+                        <li>Data logging and analytics</li>
+                        <li>Multi-drone coordination capabilities</li>
+                    </ul>
+
+                    <h3>Technical Implementation</h3>
+                    <p>The system leverages ROS2's distributed architecture to create a modular and scalable solution. Computer vision algorithms process real-time camera feeds for obstacle detection and target recognition. Machine learning models enable intelligent decision-making for complex flight scenarios.</p>
+                    
+                    <p>The control interface provides operators with comprehensive monitoring tools, including live video feeds, telemetry data, and interactive maps. Safety protocols ensure reliable operation even in challenging conditions.</p>
+                </div>
+                
+                <div class="project-sidebar">
+                    <div class="project-card">
+                        <h3>Project Details</h3>
+                        <p><strong>Duration:</strong> 6 months</p>
+                        <p><strong>Team Size:</strong> 4 developers</p>
+                        <p><strong>My Role:</strong> Lead Developer</p>
+                        <p><strong>Status:</strong> Production Ready</p>
+                        
+                        <h4>Technologies Used</h4>
+                        <div class="skill-items" style="grid-template-columns: 1fr;">
+                            <div class="skill-item">
+                                <i class="fas fa-robot"></i>
+                                <span>ROS2 Jazzy</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python 3.12</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-eye"></i>
+                                <span>OpenCV 4.8</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-brain"></i>
+                                <span>TensorFlow</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-satellite-dish"></i>
+                                <span>MAVLink Protocol</span>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="https://github.com" target="_blank" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="#" class="btn btn-outline" style="width: 100%;">
+                                <i class="fas fa-play"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Gallery -->
+            <div class="project-gallery">
+                <div class="gallery-item">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-map"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="gallery-item">
+                    <i class="fas fa-cogs"></i>
+                </div>
+            </div>
+
+            <!-- Additional Information -->
+            <div style="margin-top: 3rem;">
+                <h2>Challenges and Solutions</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div class="project-card">
+                        <h3>Real-time Processing</h3>
+                        <p>Processing multiple sensor inputs and computer vision algorithms in real-time required optimization of data pipelines and efficient memory management.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Safety Protocols</h3>
+                        <p>Implementing fail-safe mechanisms and emergency procedures to ensure safe operation in all conditions, including communication loss and system failures.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Sensor Fusion</h3>
+                        <p>Combining data from GPS, IMU, cameras, and LIDAR sensors to create accurate positioning and navigation systems using Kalman filtering techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Aditya. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
