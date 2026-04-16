@@ -13,6 +13,8 @@ A modern, responsive portfolio website showcasing projects and skills in web dev
 
 ## Technologies Used
 
+Live Demo:https://adityajeegari.github.io/MyPortfolio/
+
 ### Frontend
 - HTML5
 - CSS3 (Flexbox, Grid, Custom Properties)
